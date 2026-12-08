@@ -1,11 +1,4 @@
--- ============================================================
--- ZEY / euzey.site — setup do banco sem Firebase
--- ============================================================
--- ANTES DE RODAR:
--- Troque mabobeatz@gmail.com pelo MESMO e-mail que você criar em
--- Authentication > Users no painel do Supabase.
--- Exemplo: lower('gui@email.com')
--- ============================================================
+
 
 create table if not exists public.gallery_settings (
   id text primary key,
